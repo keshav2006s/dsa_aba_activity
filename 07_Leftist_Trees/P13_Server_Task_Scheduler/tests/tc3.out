@@ -1,0 +1,24 @@
+ADD T1: queued with priority 5
+ADD T2: queued with priority 3
+ADD T3: queued with priority 8
+ADD T4: queued with priority 1
+ADD T5: queued with priority 9
+ADD T6: queued with priority 2
+ADD T7: queued with priority 4
+SHOW: leftist heap (preorder)
+    T4 [priority=1, npl=2]
+        L:T2 [priority=3, npl=1]
+            L:T1 [priority=5, npl=0]
+            R:T3 [priority=8, npl=0]
+        R:T6 [priority=2, npl=1]
+            L:T5 [priority=9, npl=0]
+            R:T7 [priority=4, npl=0]
+RUN: executing T4 (priority 1)
+RUN: executing T6 (priority 2)
+RUN: executing T2 (priority 3)
+SHOW: leftist heap (preorder)
+    T7 [priority=4, npl=1]
+        L:T3 [priority=8, npl=0]
+        R:T1 [priority=5, npl=0]
+            L:T5 [priority=9, npl=0]
+SIZE: 4 pending task(s)

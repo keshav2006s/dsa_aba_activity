@@ -1,0 +1,17 @@
+INSERT 50: added
+INSERT 30: added
+INSERT 70: added
+INSERT 20: added
+INSERT 40: added
+INSERT 60: added
+INSERT 80: added
+INSERT 35: added
+INSERT 45: added
+DELETE 20: removed (leaf node)
+DELETE 30: removed (one child)
+DELETE 40: removed (two children, replaced by inorder successor 45)
+DELETE 50: removed (two children, replaced by inorder successor 60)
+DELETE 999: not found
+INORDER: 35:B35 45:B45 60:B60 70:B70 80:B80
+HEIGHT: 3 level(s)
+COUNT: 5 book(s)

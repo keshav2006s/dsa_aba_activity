@@ -1,0 +1,20 @@
+Evaluation timeline (time slice = 4 minutes)
+t=  0-  4  Script 101 evaluated for 4 min  (remaining 6)
+t=  4-  8  Script 102 evaluated for 4 min  (remaining 1)
+t=  8- 12  Script 103 evaluated for 4 min  (remaining 4)
+t= 12- 15  Script 104 evaluated for 3 min  -> COMPLETED
+t= 15- 19  Script 101 evaluated for 4 min  (remaining 2)
+t= 19- 20  Script 102 evaluated for 1 min  -> COMPLETED
+t= 20- 24  Script 103 evaluated for 4 min  -> COMPLETED
+t= 24- 26  Script 101 evaluated for 2 min  -> COMPLETED
+
+Completion order
+Rank  Script   Burst  Completion  Waiting
+1     104      3      15          12
+2     102      5      20          15
+3     103      8      24          16
+4     101      10     26          16
+
+Total slices used : 8
+Average turnaround: 21.25 minutes
+Average waiting   : 14.75 minutes

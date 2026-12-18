@@ -1,0 +1,10 @@
+INSERT 10: added
+INSERT 20: added
+INSERT 30: added
+INSERT 40: added
+INSERT 50: added
+HEIGHT: 5 level(s)
+DELETE 10: removed (one child)
+HEIGHT: 4 level(s)
+MIN: 20 (Book20)
+INORDER: 20:Book20 30:Book30 40:Book40 50:Book50

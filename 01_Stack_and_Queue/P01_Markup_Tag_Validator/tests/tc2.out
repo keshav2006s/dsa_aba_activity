@@ -1,0 +1,4 @@
+Line 1: VALID (maximum nesting depth 2)
+Line 2: INVALID - expected </b> but found </p> at position 20
+Line 3: VALID (maximum nesting depth 0)
+Line 4: INVALID - tag at position 10 is not terminated by '>'

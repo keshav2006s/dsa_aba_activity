@@ -1,0 +1,12 @@
+Evaluation timeline (time slice = 5 minutes)
+t=  0-  5  Script 401 evaluated for 5 min  (remaining 7)
+t=  5- 10  Script 401 evaluated for 5 min  (remaining 2)
+t= 10- 12  Script 401 evaluated for 2 min  -> COMPLETED
+
+Completion order
+Rank  Script   Burst  Completion  Waiting
+1     401      12     12          0
+
+Total slices used : 3
+Average turnaround: 12.00 minutes
+Average waiting   : 0.00 minutes

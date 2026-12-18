@@ -1,0 +1,9 @@
+Shelf is empty
+INSERT 5: book added to the shelf
+INSERT 5: already on the shelf
+NEXT 5: none (5 is the last book)
+PREV 5: none (5 is the first book)
+INSERT 3: book added to the shelf
+INSERT 8: book added to the shelf
+NEXT 5: 8
+PREV 8: 5

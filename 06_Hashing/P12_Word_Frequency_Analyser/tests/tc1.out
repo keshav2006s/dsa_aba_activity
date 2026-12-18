@@ -1,0 +1,17 @@
+Total words    : 13
+Distinct words : 9
+
+Hash table (7 buckets, separate chaining)
+  Bucket 0: was(1)
+  Bucket 1: the(3) brown(1)
+  Bucket 2: empty
+  Bucket 3: jumps(1) over(1)
+  Bucket 4: quick(2)
+  Bucket 5: empty
+  Bucket 6: fox(2) lazy(1) dog(1)
+Longest chain  : bucket 6 with 3 word(s)
+
+Top 3 word(s) by frequency
+  1. the        3
+  2. fox        2
+  3. quick      2

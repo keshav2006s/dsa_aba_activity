@@ -1,0 +1,6 @@
+Duplicate roll number 8 ignored
+Duplicate roll number 15 ignored
+Inorder (via threads): 4 8 11 15 22 30
+Query 1: range [5, 12] -> 8 11  (2 roll numbers)
+Query 2: range [16, 29] -> 22  (1 roll numbers)
+Query 3: range [0, 3] -> none

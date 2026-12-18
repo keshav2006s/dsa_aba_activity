@@ -1,0 +1,12 @@
+Nodes (family members) : 9
+Leaf nodes             : 3
+Height (edges)         : 4
+Mirror symmetric       : NO
+Diameter (edges)       : 6
+Level sums:
+  Level 0: 10
+  Level 1: 25
+  Level 2: 15
+  Level 3: 7
+  Level 4: 8
+Level with maximum sum : 1 (sum = 25)

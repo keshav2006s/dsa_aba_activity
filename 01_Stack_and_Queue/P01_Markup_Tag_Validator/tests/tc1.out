@@ -1,0 +1,5 @@
+Line 1: VALID (maximum nesting depth 3)
+Line 2: INVALID - expected </i> but found </b> at position 11
+Line 3: VALID (maximum nesting depth 1)
+Line 4: INVALID - closing tag </p> at position 1 has no opening tag
+Line 5: INVALID - tag <b> is never closed

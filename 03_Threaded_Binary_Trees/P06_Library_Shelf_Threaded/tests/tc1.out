@@ -1,0 +1,14 @@
+INSERT 40: book added to the shelf
+INSERT 20: book added to the shelf
+INSERT 60: book added to the shelf
+INSERT 10: book added to the shelf
+INSERT 30: book added to the shelf
+INSERT 50: book added to the shelf
+INSERT 70: book added to the shelf
+Shelf (left to right): 10 20 30 40 50 60 70
+NEXT 30: 40
+PREV 30: 20
+NEXT 70: none (70 is the last book)
+PREV 10: none (10 is the first book)
+Shelf (right to left): 70 60 50 40 30 20 10
+NEXT 99: book 99 is not on the shelf

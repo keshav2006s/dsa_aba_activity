@@ -1,0 +1,16 @@
+INSERT 50 DataStructures
+INSERT 30 Algorithms
+INSERT 70 Networks
+INSERT 20 Compilers
+INSERT 40 Databases
+INSERT 60 Graphics
+INSERT 80 Security
+INSERT 35 Linux
+INSERT 30 DuplicateBook
+SEARCH 40
+SEARCH 99
+MIN
+MAX
+HEIGHT
+COUNT
+INORDER

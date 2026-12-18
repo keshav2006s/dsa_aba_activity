@@ -1,0 +1,15 @@
+Preorder   : Neha(10) Raj(20) Tara(40) Om(50) Zoya(60) Isha(30) 
+Inorder    : Tara(40) Zoya(60) Om(50) Raj(20) Neha(10) Isha(30) 
+Postorder  : Zoya(60) Om(50) Tara(40) Raj(20) Isha(30) Neha(10) 
+Level order:
+  Level 0: Neha 
+  Level 1: Raj Isha 
+  Level 2: Tara 
+  Level 3: Om 
+  Level 4: Zoya 
+Employees without reports: Isha Zoya
+Total employees          : 6
+Hierarchy height (levels): 5
+Leaf employees           : 2
+Managers with 1 report   : 3
+Chain of command for 99  : employee not found

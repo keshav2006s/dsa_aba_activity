@@ -1,0 +1,16 @@
+ADD Backup: queued with priority 3
+ADD DatabaseRepair: queued with priority 1
+ADD EmailSync: queued with priority 2
+ADD LogRotate: queued with priority 3
+PEEK: next task is DatabaseRepair (priority 1)
+SIZE: 4 pending task(s)
+RUN: executing DatabaseRepair (priority 1)
+RUN: executing EmailSync (priority 2)
+SHOW: leftist heap (preorder)
+    Backup [priority=3, npl=0]
+        L:LogRotate [priority=3, npl=0]
+RUN: executing Backup (priority 3)
+RUN: executing LogRotate (priority 3)
+RUN: no pending tasks
+SIZE: 0 pending task(s)
+PEEK: no pending tasks

@@ -1,0 +1,14 @@
+ADD A: queued with priority 2
+ADD B: queued with priority 2
+ADD C: queued with priority 2
+ADD D: queued with priority 1
+SHOW: leftist heap (preorder)
+    D [priority=1, npl=0]
+        L:A [priority=2, npl=1]
+            L:B [priority=2, npl=0]
+            R:C [priority=2, npl=0]
+RUN: executing D (priority 1)
+RUN: executing A (priority 2)
+RUN: executing B (priority 2)
+RUN: executing C (priority 2)
+SHOW: heap is empty

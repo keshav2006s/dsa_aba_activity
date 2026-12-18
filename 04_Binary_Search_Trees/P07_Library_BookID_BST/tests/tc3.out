@@ -1,0 +1,11 @@
+MIN: library is empty
+MAX: library is empty
+HEIGHT: 0 level(s)
+COUNT: 0 book(s)
+INORDER:
+SEARCH 1: not found
+DELETE 1: not found
+INSERT 1: added
+MIN: 1 (OnlyBook)
+DELETE 1: removed (leaf node)
+COUNT: 0 book(s)

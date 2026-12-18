@@ -1,0 +1,9 @@
+Hospital A: 3 patient(s), most critical: Bala (severity 1)
+Hospital B: 0 patient(s)
+
+Merged queue: 3 patient(s), most critical: Bala (severity 1)
+
+Treatment order
+   1. Bala       severity 1  (hospital A)
+   2. Chitra     severity 2  (hospital A)
+   3. Asha       severity 3  (hospital A)

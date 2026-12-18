@@ -1,0 +1,33 @@
+Adjacency matrix (8 stations)
+   0 = Majestic
+   1 = Cubbon_Park
+   2 = MG_Road
+   3 = Indiranagar
+   4 = Baiyappanahalli
+   5 = Vidhana_Soudha
+   6 = KR_Market
+   7 = Lalbagh
+      0  1  2  3  4  5  6  7 
+   0  0  0  0  0  0  1  1  0 
+   1  0  0  1  0  0  1  0  0 
+   2  0  1  0  1  0  0  0  0 
+   3  0  0  1  0  1  0  0  0 
+   4  0  0  0  1  0  0  0  0 
+   5  1  1  0  0  0  0  0  0 
+   6  1  0  0  0  0  0  0  1 
+   7  0  0  0  0  0  0  1  0 
+
+Trip 1: Majestic to Baiyappanahalli
+  Route: Majestic -> Vidhana_Soudha -> Cubbon_Park -> MG_Road -> Indiranagar -> Baiyappanahalli
+  Hops : 5
+
+Trip 2: Lalbagh to MG_Road
+  Route: Lalbagh -> KR_Market -> Majestic -> Vidhana_Soudha -> Cubbon_Park -> MG_Road
+  Hops : 5
+
+Trip 3: MG_Road to MG_Road
+  Route: MG_Road
+  Hops : 0
+
+Trip 4: Majestic to Whitefield
+  Unknown station

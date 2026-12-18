@@ -1,0 +1,16 @@
+INSERT 50: added
+INSERT 30: added
+INSERT 70: added
+INSERT 20: added
+INSERT 40: added
+INSERT 60: added
+INSERT 80: added
+INSERT 35: added
+INSERT 30: rejected (ID already exists)
+SEARCH 40: found "Databases"
+SEARCH 99: not found
+MIN: 20 (Compilers)
+MAX: 80 (Security)
+HEIGHT: 4 level(s)
+COUNT: 8 book(s)
+INORDER: 20:Compilers 30:Algorithms 35:Linux 40:Databases 50:DataStructures 60:Graphics 70:Networks 80:Security

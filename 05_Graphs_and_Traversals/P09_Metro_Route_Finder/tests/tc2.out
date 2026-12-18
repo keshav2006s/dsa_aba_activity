@@ -1,0 +1,29 @@
+Adjacency matrix (6 stations)
+   0 = Alpha
+   1 = Beta
+   2 = Gamma
+   3 = Delta
+   4 = Epsilon
+   5 = Zeta
+      0  1  2  3  4  5 
+   0  0  1  0  0  0  0 
+   1  1  0  1  0  0  0 
+   2  0  1  0  0  0  0 
+   3  0  0  0  0  1  0 
+   4  0  0  0  1  0  0 
+   5  0  0  0  0  0  0 
+
+Trip 1: Alpha to Gamma
+  Route: Alpha -> Beta -> Gamma
+  Hops : 2
+
+Trip 2: Alpha to Epsilon
+  No route available
+
+Trip 3: Zeta to Zeta
+  Route: Zeta
+  Hops : 0
+
+Trip 4: Gamma to Alpha
+  Route: Gamma -> Beta -> Alpha
+  Hops : 2

@@ -1,0 +1,10 @@
+INSERT 100: book added to the shelf
+INSERT 90: book added to the shelf
+INSERT 80: book added to the shelf
+INSERT 110: book added to the shelf
+INSERT 120: book added to the shelf
+Shelf (left to right): 80 90 100 110 120
+Shelf (right to left): 120 110 100 90 80
+NEXT 80: 90
+PREV 120: 110
+PREV 80: none (80 is the first book)

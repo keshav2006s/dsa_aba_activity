@@ -1,0 +1,3 @@
+Line 1: VALID (maximum nesting depth 4)
+Line 2: INVALID - expected </x> but found </y> at position 4
+Line 3: INVALID - empty tag name at position 1

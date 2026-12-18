@@ -1,0 +1,25 @@
+Evaluation timeline (time slice = 2 minutes)
+t=  0-  2  Script 301 evaluated for 2 min  (remaining 3)
+t=  2-  4  Script 302 evaluated for 2 min  (remaining 1)
+t=  4-  6  Script 303 evaluated for 2 min  (remaining 5)
+t=  6-  8  Script 304 evaluated for 2 min  -> COMPLETED
+t=  8- 10  Script 305 evaluated for 2 min  (remaining 2)
+t= 10- 12  Script 301 evaluated for 2 min  (remaining 1)
+t= 12- 13  Script 302 evaluated for 1 min  -> COMPLETED
+t= 13- 15  Script 303 evaluated for 2 min  (remaining 3)
+t= 15- 17  Script 305 evaluated for 2 min  -> COMPLETED
+t= 17- 18  Script 301 evaluated for 1 min  -> COMPLETED
+t= 18- 20  Script 303 evaluated for 2 min  (remaining 1)
+t= 20- 21  Script 303 evaluated for 1 min  -> COMPLETED
+
+Completion order
+Rank  Script   Burst  Completion  Waiting
+1     304      2      8           6
+2     302      3      13          10
+3     305      4      17          13
+4     301      5      18          13
+5     303      7      21          14
+
+Total slices used : 12
+Average turnaround: 15.40 minutes
+Average waiting   : 11.20 minutes

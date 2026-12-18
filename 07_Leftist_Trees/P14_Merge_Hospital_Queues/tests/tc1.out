@@ -1,0 +1,13 @@
+Hospital A: 4 patient(s), most critical: Meena (severity 1)
+Hospital B: 3 patient(s), most critical: Arun (severity 1)
+
+Merged queue: 7 patient(s), most critical: Meena (severity 1)
+
+Treatment order
+   1. Meena      severity 1  (hospital A)
+   2. Arun       severity 1  (hospital B)
+   3. Ravi       severity 2  (hospital A)
+   4. Divya      severity 2  (hospital A)
+   5. Vikram     severity 2  (hospital B)
+   6. Kiran      severity 3  (hospital A)
+   7. Sita       severity 3  (hospital B)

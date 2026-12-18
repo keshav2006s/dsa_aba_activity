@@ -1,0 +1,15 @@
+Hash table created: size 5, hash(k) = k mod 5
+ADD 14: hash = 4, stored in slot 4 after 1 probe(s)
+ADD 9: hash = 4, stored in slot 0 after 2 probe(s)
+ADD 19: hash = 4, stored in slot 1 after 3 probe(s)
+FIND 19: found at slot 1 after 3 probe(s)
+ADD 9: permit already exists
+FIND 4: not found after 4 probe(s)
+REMOVE 9: slot 0 marked as deleted (tombstone)
+FIND 19: found at slot 1 after 3 probe(s)
+Table:
+  [0] <deleted>
+  [1] 19
+  [2] --
+  [3] --
+  [4] 14

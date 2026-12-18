@@ -1,0 +1,8 @@
+Edge 2-1 ignored (self-loop or duplicate)
+Edge 3-3 ignored (self-loop or duplicate)
+Connected components (DFS order):
+  Component 1: 1 2 3
+  Component 2: 4 5
+  Component 3: 6 7
+Number of connected components: 3
+Cycle detected: NO (the network is a forest)

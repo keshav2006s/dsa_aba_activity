@@ -1,0 +1,9 @@
+LCA 20 40: 30
+LCA 20 80: 50
+LCA 60 80: 70
+LCA 20 99: 99 not present in the tree
+FLOOR 45: 40
+FLOOR 10: none
+CEIL 45: 50
+CEIL 85: none
+RANGESUM 30 70: sum = 250 (5 prices)

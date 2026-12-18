@@ -1,0 +1,5 @@
+Inorder (via threads): 20 30 35 40 45 50 60 65 70 80
+Query 1: range [35, 60] -> 35 40 45 50 60  (5 roll numbers)
+Query 2: range [1, 20] -> 20  (1 roll numbers)
+Query 3: range [81, 100] -> none
+Query 4: range [40, 40] -> 40  (1 roll numbers)

@@ -1,0 +1,12 @@
+Hash table created: size 3, hash(k) = k mod 3
+ADD 3: hash = 0, stored in slot 0 after 1 probe(s)
+ADD 6: hash = 0, stored in slot 1 after 2 probe(s)
+ADD 9: hash = 0, stored in slot 2 after 3 probe(s)
+ADD 12: table is full
+FIND 12: not found after 3 probe(s)
+REMOVE 6: slot 1 marked as deleted (tombstone)
+ADD 12: hash = 0, stored in slot 1 after 2 probe(s) (reused a deleted slot)
+Table:
+  [0] 3
+  [1] 12
+  [2] 9

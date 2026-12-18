@@ -1,0 +1,19 @@
+Total words    : 34
+Distinct words : 18
+
+Hash table (7 buckets, separate chaining)
+  Bucket 0: are(1) data(3) fast(1) sorted(1) possible(1)
+  Bucket 1: also(1) and(2) graph(1)
+  Bucket 2: queue(2) structures(1) hashing(1)
+  Bucket 3: is(2) list(2) lookup(2)
+  Bucket 4: stack(2)
+  Bucket 5: tree(2) makes(2)
+  Bucket 6: a(7)
+Longest chain  : bucket 0 with 5 word(s)
+
+Top 5 word(s) by frequency
+  1. a          7
+  2. data       3
+  3. and        2
+  4. is         2
+  5. list       2

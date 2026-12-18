@@ -1,0 +1,13 @@
+Preorder   : Asha(1) Ravi(2) Kiran(4) Divya(5) Meena(3) Arun(6) Sneha(7) 
+Inorder    : Kiran(4) Ravi(2) Divya(5) Asha(1) Arun(6) Meena(3) Sneha(7) 
+Postorder  : Kiran(4) Divya(5) Ravi(2) Arun(6) Sneha(7) Meena(3) Asha(1) 
+Level order:
+  Level 0: Asha 
+  Level 1: Ravi Meena 
+  Level 2: Kiran Divya Arun Sneha 
+Employees without reports: Kiran Divya Arun Sneha
+Total employees          : 7
+Hierarchy height (levels): 3
+Leaf employees           : 4
+Managers with 1 report   : 0
+Chain of command for 6  : Asha -> Meena -> Arun

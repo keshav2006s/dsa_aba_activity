@@ -1,0 +1,16 @@
+Total words    : 4
+Distinct words : 2
+
+Hash table (7 buckets, separate chaining)
+  Bucket 0: hello(3)
+  Bucket 1: empty
+  Bucket 2: world(1)
+  Bucket 3: empty
+  Bucket 4: empty
+  Bucket 5: empty
+  Bucket 6: empty
+Longest chain  : bucket 0 with 1 word(s)
+
+Top 2 word(s) by frequency
+  1. hello      3
+  2. world      1

@@ -1,0 +1,20 @@
+Adjacency matrix (5 stations)
+   0 = North
+   1 = Central
+   2 = South
+   3 = East
+   4 = West
+      0  1  2  3  4 
+   0  0  1  0  0  0 
+   1  1  0  1  0  0 
+   2  0  1  0  1  0 
+   3  0  0  1  0  1 
+   4  0  0  0  1  0 
+
+Trip 1: North to West
+  Route: North -> Central -> South -> East -> West
+  Hops : 4
+
+Trip 2: West to Central
+  Route: West -> East -> South -> Central
+  Hops : 3

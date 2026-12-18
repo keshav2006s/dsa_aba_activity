@@ -1,0 +1,11 @@
+Preorder   : Founder(1) 
+Inorder    : Founder(1) 
+Postorder  : Founder(1) 
+Level order:
+  Level 0: Founder 
+Employees without reports: Founder
+Total employees          : 1
+Hierarchy height (levels): 1
+Leaf employees           : 1
+Managers with 1 report   : 0
+Chain of command for 1  : Founder
